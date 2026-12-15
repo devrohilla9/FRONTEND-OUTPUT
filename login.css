@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fullscreen video styling */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.card {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.3); /* Transparent black background ONLY */
+  width: 55vw;
+  height: 80vh;
+  margin-top: 10vh;
+  margin-left: 22vw;
+  border-radius: 19px;
+  border: 3px solid rgba(255, 255, 255, 0.3); /* Keeps your subtle border look */
+  box-shadow: 0 15px 15px -10px rgba(255, 255, 255, 0.4);
+  z-index: 1; /* Keeps card above the video */
+}
+
+.cardoflogin {
+  position: relative;
+  width: 26vw;
+  height: 70vh;
+  margin-top: 5vh;
+  margin-left: 27vw;
+  /* border-radius: 10px; */
+  padding: 20px;
+  z-index: 2;
+  background: rgba(217,228,216,0.10);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 18px;
+
+}
+
+#loginheading {
+  text-align: center;
+  color: #ffff; /* Now 100% solid black! */
+  font-size: 50px;
+ font-family: "Orbitron", sans-serif;
+
+  font-family: "Zeyada", cursive;
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 25px;
+  
+}
+
+
+#email {
+   position: relative;
+
+   background: rgba(217,228,216,0.20);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 12px;
+  height: 40px;
+  width: 20vw;
+text-align: center;
+  margin-top: 20px;
+  margin-left: 18px;
+
+}
+#password {
+   position: relative;
+
+   background: rgba(217,228,216,0.20);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 12px;
+  height: 40px;
+  width: 20vw;
+  text-align: center;
+
+  margin-top: 17px;
+  margin-left: 18px;
+
+}
+
+#submitbutton {
+   position: relative;
+
+   background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 12px;
+  height: 40px;
+  width: 11vw;
+
+  margin-top: 27px;
+  margin-left: 18px;
+
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  color: whitesmoke;
+  
+}
+
+
+.custom-form input::placeholder {
+  color: #ffffff;      /* Sets solid dark gray text */
+  opacity: 1;          /* Prevents browsers from fading the color */
+  font-size: 14px;
+ 
+}
